@@ -1,4 +1,5 @@
-<h1 align="center">AlleBlockV2</h1>
+<p align="center"><i>Kliknij w link poniżej, aby zasubskrybować listę / Click the link below to subscribe</i></p>
+<h1 align="center"><a href="https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw.githubusercontent.com%2Fcrpl21%2FAlleBlockV2%2Frefs%2Fheads%2Fmaster%2FAlleBlockV2.txt&title=AlleBlockV2">AlleBlockV2</a></h1>
 <p align="center">Najświeższy zestaw filtrów dla uBO/AdGuard usuwający lub dezaktywujący zdecydowaną większość zbędnych, a także irytujących elementów (wliczając w to ai slop) portali ogłoszeniowych Allegro, OLX, Vinted i innych. Kontynuacja projektu <a href="https://github.com/maciejtarmas/AlleBlock"><i>AlleBlock</i></a> od @maciejtarmas.</p>
 <p align="center">Brak negatywnego wpływu na podstawową funkcjonalność platform - lista została stworzona dla zwiększenia komfortu użytkowania.</p>
 <p align="center">Do skutecznego działania listy zalecana jest wtyczka uBlock Origin lub AdGuard; wbudowany bloker reklam przeglądarki Brave również powinien sobie poradzić.</p>
@@ -11,7 +12,7 @@
   <li>W zakładce <code>Ustawienia</code> na samym dole zaznacz <code>Jestem zaawansowanym użytkownikiem</code> i kliknij w trybiki obok po prawej</li>
   <li>Otworzy się nowa karta, tam znajdź linijkę zaczynającą się od <code>trustedListPrefixes</code> i na jej końcu zrób spację i wklej to:</li><code>https://raw.githubusercontent.com/crpl21/AlleBlockV2/</code>
   <li>Aby zapisać, kliknij przycisk <code>Zastosuj zmiany</code>.</li>
-  <li>Nie działa? Zaimportuj ponownie listę wklejając poniższy link (dotychczas używaną usuń):</li>
+  <li>Nie działa? Zaimportuj ponownie listę klikając w nagłówek lub wklejając poniższy link (dotychczas używaną usuń):</li>
 </ul>
 <h3 align="center">https://raw.githubusercontent.com/crpl21/AlleBlockV2/refs/heads/master/AlleBlockV2.txt</h3>
 
